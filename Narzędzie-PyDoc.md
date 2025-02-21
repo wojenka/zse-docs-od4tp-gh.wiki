@@ -1,10 +1,10 @@
 Link: https://docs.python.org/3/library/pydoc.html
 ### Instalacja
-To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip` przez twórców Python'a
+To narzędzie jest dostępne jako moduł <s>do instalacji z managera pakietów `pip`</s> przez twórców Python'a
 
-`pip install pydoc`
+<s>`pip install pydoc`</s>
 
-`python3 -m pip install pydoc`
+<s>`python3 -m pip install pydoc`</s>
 ### Użycie
 Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 
